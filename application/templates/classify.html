@@ -1,0 +1,31 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+    <div class="jumbotron">
+        <h1 class="display-4">Classification Results</h1>
+        <hr class="my-4">
+        <h3>Predicted label: {{ label }}</h3>
+        
+        <br><br>
+        {% if label != 'No Seizure Detected' %}
+            <a class="btn btn-primary btn-lg" href="{{ url_for('visualize', filename=filename) }}" role="button">Visualize</a>
+        {% endif %}
+        <a class="btn btn-secondary btn-lg" href="{{ url_for('index') }}" role="button">Back to Upload</a>
+    </div>
+
+    <div class="jumbotron">
+        <form method="POST">
+            <label for="seizure-type">Doctor's input - Select Seizure Type:</label>
+            <select name="seizure-type" id="seizure-type">
+                <option value="Focal Seizure">Complex Partial Seizure</option>
+                <option value="Clonic Seizure">Clonic Seizure</option>
+                <option value="Tonic Seizure"> Tonic Seizure</option>
+                <option value="Absence Seizure">Absence Seizure</option>
+                <option value="Focal Seizure">Myoclonic Seizure</option>
+                <option value="Clonic Seizure">Generalized Non-Specific Seizure</option>
+                <option value="Tonic Seizure"> Simple Partial Seizure</option>
+                <option value="Absence Seizure">Tonic-clonic Seizure</option>
+                </select>
+        </form>
+    </div>
+{% endblock %}

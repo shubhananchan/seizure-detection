@@ -1,0 +1,11 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+    <div class="jumbotron">
+        <h1 class="display-4">Upload Status</h1>
+        <p class="lead">File upload status:</p>
+        <hr class="my-4">
+        <p>{{ get_flashed_messages()[0] }}</p>
+        <a class="btn btn-primary btn-lg" href="{{ url_for('index') }}" role="button">Back to Upload</a>
+    </div>
+{% endblock %}

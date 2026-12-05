@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+application/.venv/
+__pycache__/
+*.pyc
+
+# Raw EEG datasets (TUH EEG Seizure Corpus - restricted by data use agreement, not for redistribution)
+edf files/
+artifacts/
+uploads/
+application/uploads/
+eeg_data_part2/
+
+# Demo videos (too large for git)
+*.mp4
+
+# Unrelated installer files found in this folder
+Install Security for Mac.zip
+Install Security for Windows.exe
+RemovableMediaAccessUtility.exe
+RemovableMediaAccessUtility.dmg
